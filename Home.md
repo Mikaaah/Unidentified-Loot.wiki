@@ -1,28 +1,27 @@
-# TNK Loot Identification
+<p align="center"><img src="https://github.com/Mikaaah/TNK-Loot-Identification/raw/refs/heads/main/docs/assets/banner.png" alt="Loot Unidentified" width="100%"></p>
 
-Wynncraft-inspired unidentified equipment, a seven-slot Guild Identifier and configurable Guild progression for Minecraft 1.21.1 / NeoForge.
+<p align="center"><a href="https://github.com/Mikaaah/TNK-Loot-Identification"><img src="https://github.com/Mikaaah/TNK-Loot-Identification/raw/refs/heads/main/docs/assets/logo.png" alt="Loot Unidentified logo" width="160"></a></p>
 
-**Documented version: 0.6.1-alpha · Java 21 · Apotheosis required**
+<h1 align="center">Loot Unidentified</h1>
 
-Collect unidentified weapons, bows, armor, tools and accessories. Bring them to an Identifier, review the price and confirm to reveal equipment with real Apotheosis affixes. Equipment keeps its original registered item and moveset integrations.
+<p align="center"><a href="https://www.curseforge.com/minecraft/mc-mods/unidentified-loot-a-towns-kingdoms-mod">CurseForge</a> · <a href="https://github.com/Mikaaah/TNK-Loot-Identification/wiki">Wiki</a> · <a href="https://github.com/Mikaaah/TNK-Loot-Identification/issues">Report an issue</a> · <a href="https://github.com/Mikaaah/TNK-Loot-Identification/blob/main/CHANGELOG.md">Changelog</a></p>
 
-## Documentation
+<p align="center"><img alt="Minecraft 1.21.1" src="https://img.shields.io/badge/Minecraft-1.21.1-568736?style=flat-square"> <img alt="NeoForge" src="https://img.shields.io/badge/Loader-NeoForge-d77828?style=flat-square"></p>
 
-- [Getting Started](https://github.com/Mikaaah/TNK-Loot-Identification/wiki/Getting-Started)
-- [Identifier and Loot](https://github.com/Mikaaah/TNK-Loot-Identification/wiki/Identifier-and-Loot)
-- [Progression and Teams](https://github.com/Mikaaah/TNK-Loot-Identification/wiki/Progression-and-Teams)
-- [Commands and Admin Editor](https://github.com/Mikaaah/TNK-Loot-Identification/wiki/Commands-and-Admin-Editor)
-- [Configuration](https://github.com/Mikaaah/TNK-Loot-Identification/wiki/Configuration)
-- [Apotheosis Presets](https://github.com/Mikaaah/TNK-Loot-Identification/wiki/Apotheosis-Presets)
-- [FTB Quests Integration](https://github.com/Mikaaah/TNK-Loot-Identification/wiki/FTB-Quests-Integration)
-- [Troubleshooting](https://github.com/Mikaaah/TNK-Loot-Identification/wiki/Troubleshooting)
-- [Development](https://github.com/Mikaaah/TNK-Loot-Identification/wiki/Development)
-- [Changelog](https://github.com/Mikaaah/TNK-Loot-Identification/wiki/Changelog)
+Unidentified equipment, a seven-slot Guild Identifier and configurable progression with real Apotheosis affixes.
 
-## Downloads and support
+Collect tokens, review the identification price and reveal equipment while retaining its original item behavior.
 
-- [Successful builds](https://github.com/Mikaaah/TNK-Loot-Identification/actions/workflows/build.yml): open a successful run and download its artifact; install the plain JAR.
-- [Source code](https://github.com/Mikaaah/TNK-Loot-Identification)
-- [Report a bug](https://github.com/Mikaaah/TNK-Loot-Identification/issues/new?template=bug_report.yml)
+- [Getting started](Getting-Started)
+- [Identifier and loot](Identifier-and-Loot)
+- [Progression and teams](Progression-and-Teams)
+- [Commands and editor](Commands-and-Admin-Editor)
+- [Configuration](Configuration)
+- [Apotheosis presets](Apotheosis-Presets)
+- [FTB Quests](FTB-Quests-Integration)
+- [Troubleshooting](Troubleshooting)
+- [Changelog](Changelog)
 
-Existing configuration files are preserved across updates. Consult Configuration and Apotheosis Presets before changing an existing pack.
+These guides describe the checked-in 0.6.1-alpha source. Use the changelog accompanying your installed JAR when comparing versions.
+
+[← Wiki home](https://github.com/Mikaaah/TNK-Loot-Identification/wiki/Home)
